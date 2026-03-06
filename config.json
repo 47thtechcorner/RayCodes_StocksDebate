@@ -1,0 +1,21 @@
+{
+    "stock_ticker": "TSLA",
+    "agents": {
+        "bull": {
+            "model": "qwen3.5:0.8b",
+            "role": "Stock Market Bull Analyst",
+            "goal": "Explain why {stock_ticker} is a strong buy and focus on growth and upside potential."
+        },
+        "bear": {
+            "model": "qwen3.5:0.8b",
+            "role": "Stock Market Bear Analyst",
+            "goal": "Explain the risks and downsides of investing in {stock_ticker} and why it might be overvalued."
+        },
+        "moderator": {
+            "model": "qwen3.5:0.8b",
+            "role": "Chief Investment Officer",
+            "goal": "Moderate the debate between the Bull and the Bear and provide a balanced final verdict on {stock_ticker}."
+        }
+    },
+    "ollama_base_url": "http://localhost:11434"
+}
